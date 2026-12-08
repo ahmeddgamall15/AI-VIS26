@@ -27,7 +27,7 @@ We started with a confusion matrix and found **177 shirts predicted as coats**.
 
 We then explored the appearance of the lower sides of the shirts in two ways:
 
-- **“Average side brightness (without AI assistance):** We compared shirts with lower and higher average brightness around their sides. The Coat error rates were **6.4%** and **29.0%**, respectively.
+- **Average side brightness (without AI assistance):** We compared shirts with lower and higher average brightness around their sides. The Coat error rates were **6.4%** and **29.0%**, respectively.
 - **Side-pixel coverage (AI-assisted):** We measured the share of side pixels above a brightness threshold. The Coat error rates were **5.5%** for lower coverage and **30.2%** for higher coverage. This analysis also examined the model's probability scores and overall image brightness.
 
 Both measurements showed a relationship with the Shirt-to-Coat mistakes. Neither one directly measures sleeve length.
