@@ -74,7 +74,4 @@ These are patterns in the model's behavior, **not proof** that any single image 
 ## Running the notebooks
 
 Open a notebook in Google Colab and upload `fashion_cnn.pth` before running the cells. Fashion-MNIST is downloaded automatically.
-
-**Note:** If `phase2_ai_analysis.ipynb` still loads `fashion_cnn (1).pth`, change that filename in its loading cell to `fashion_cnn.pth` (or upload the file with the expected name).
-
 AI assistance used while developing and reviewing parts of Phase II is described in the Phase II interaction record.
