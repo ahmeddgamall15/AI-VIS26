@@ -33,6 +33,8 @@ We then explored the appearance of the lower sides of the shirts in two ways:
 Both measurements showed a relationship with the Shirt-to-Coat mistakes. Neither one directly measures sleeve length.
 
 **Phase I video:** [Watch the progress presentation](https://youtu.be/sk1LoQmr6ag)
+**Phase II video:**[https://drive.google.com/file/d/1qSuTFp8V-aHCp0YdJ67Vrc6F299XCujQ/view?usp=drive_link]
+
 
 ## Phase II – What did the model learn?
 
