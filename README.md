@@ -7,6 +7,7 @@ We are studying how a CNN recognizes clothes in the Fashion-MNIST dataset. Our m
 
 The project has two parts:
 - **Phase I:** Look at the model's predictions and find patterns in its mistakes.
+-
 - **Phase II:** Look inside the trained model to better understand those mistakes.
 
 We compare the investigations carried out by our two pairs, including the use of Generative AI during the analysis.
