@@ -7,7 +7,6 @@ We are studying how a CNN recognizes clothes in the Fashion-MNIST dataset. Our m
 
 The project has two parts:
 - **Phase I:** Look at the model's predictions and find patterns in its mistakes.
--
 - **Phase II:** Look inside the trained model to better understand those mistakes.
 
 We compare the investigations carried out by our two pairs, including the use of Generative AI during the analysis.
@@ -34,6 +33,8 @@ We then explored the appearance of the lower sides of the shirts in two ways:
 Both measurements showed a relationship with the Shirt-to-Coat mistakes. Neither one directly measures sleeve length.
 
 **Phase I video:** [Watch the progress presentation](https://youtu.be/sk1LoQmr6ag)
+
+
 **Phase II video:**[https://drive.google.com/file/d/1qSuTFp8V-aHCp0YdJ67Vrc6F299XCujQ/view?usp=drive_link]
 
 
