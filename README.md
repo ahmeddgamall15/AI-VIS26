@@ -12,7 +12,7 @@ We compare the investigations carried out by our two pairs: a **human-only pair*
 
 ## Videos
 
-- **Final presentation (both phases):** [Watch the final presentation](ADD-FINAL-VIDEO-LINK)
+- **Final presentation (both phases):** [Watch the final presentation](https://drive.google.com/file/d/1qSuTFp8V-aHCp0YdJ67Vrc6F299XCujQ/view?usp=drive_link)
 - **Midpoint video (Phase I):** [Watch the progress presentation](https://youtu.be/sk1LoQmr6ag)
 
 ## Model and dataset
